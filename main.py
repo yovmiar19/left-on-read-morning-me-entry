@@ -24,6 +24,8 @@ def validate(sentence: str) -> None:
         raise ValueError(f"length {len(sentence)} outside the 1-240 gate")
     if len(sentence) != EXPECTED_LENGTH:
         raise ValueError(f"expected {EXPECTED_LENGTH} chars, got {len(sentence)}")
+    if not sentence[0].isupper():
+        raise ValueError("line must start capitalised")
     if sentence.strip() != sentence or not sentence.strip():
         raise ValueError("line must not have surrounding whitespace")
     if "\n" in sentence or "\r" in sentence:
