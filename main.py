@@ -11,11 +11,11 @@ import re
 import sys
 
 SENTENCE = (
-    "I read it at 2am, trusted morning-me to reply, "
+    "Sorry, I read it at 2am, trusted morning-me to reply, "
     "and morning-me has ghosted both of us ever since."
 )
 OUTPUT_PATH = "/output/entry.txt"
-EXPECTED_LENGTH = 96
+EXPECTED_LENGTH = 103
 
 
 def validate(sentence: str) -> None:

@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa/yovmiar19/left-on-read-morning-me-entry/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa)
 [![reward](https://make.fun/badge/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa/yovmiar19/left-on-read-morning-me-entry/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa)
 
-> I read it at 2am, trusted morning-me to reply, and morning-me has ghosted both of us ever since.
+> Sorry, I read it at 2am, trusted morning-me to reply, and morning-me has ghosted both of us ever since.
 
 ## Why it's funny
 
@@ -30,7 +30,7 @@ intended line.
 ## Verification
 
 - Exactly one sentence, ending in its only period.
-- Exactly **96 characters** (inside the 1–240 character gate).
+- Exactly **103 characters** (inside the 1–240 character gate).
 - No links, handles, personal details, or file references in the line.
 - `main.py` validates the line (one sentence, no links/handles/file
   references, exact length) before writing, then asserts byte-identical
